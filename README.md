@@ -1,4 +1,10 @@
 # Marginalia
+
+**Live demo:** 
+
+(https://marginalia-77x6.onrender.com/)
+(free hosting: first load may take a minute. Demo data resets when the app sleeps, so register and upload a small PDF to try it.)
+
 ![CI](https://github.com/Alwyn10/marginalia/actions/workflows/ci.yml/badge.svg)
 
 ![Marginalia screenshot](screenshot-1.png)
